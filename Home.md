@@ -20,4 +20,4 @@ Just a few steps to login to the demo site of boonex dolphin
 
 If you find bugs you can put them in the github issuelist
 
-![](https://github.com/KodiFun/KodiFun/blob/master/Screenshots/script.demoboonex.com/photo_albumList.JPG?raw=true)
+![](https://github.com/KodiFun/KodiFun/blob/master/Screenshots/script.demoboonex.com/Photo_PhotosInAlbum.JPG?raw=true)
