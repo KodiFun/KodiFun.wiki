@@ -1,1 +1,0 @@
-This is just a fun project to learn the kodi add on structure

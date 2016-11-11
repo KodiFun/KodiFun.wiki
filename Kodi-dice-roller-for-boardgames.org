@@ -1,0 +1,36 @@
+* * This is just a fun project to learn the kodi addon structure.
+
+I develop on a windows machine and i like to test my code or see my log instantly
+So maybe this is not the correct way to get started but hey i'm doing this for fun so there are no rules ;-)
+
+° First of all when you are on a windows machine then download and install kodi
+° Secondly we need an python editor i use the [Notepad++](http://portableapps.com/apps/development/notepadpp_portable) on [Portableapps.com](http://portableapps.com/)
+° Then the smartest thing to do is to download an existing and working addon and install it on kodi to check it out.
+° unzip the addon on you PC and explore the directory structure and files.
+Note to myself upload a minimum addon to Github
+
+Now lets get started on our working enviroment
+The addon will be installed "normally" in this directory togheter with the other addons and repo
+
+C:\Users\USERNAME\AppData\Roaming\Kodi\
+
+open notepad++ and add this directory as workspace (select /Kodi/ dir instead of /addons/script.diceroller.game/ this way we can also have a peek in the code of the other addons)
+
+** ** Our first "pirated" Addon
+There a naming convention on how to call your addon find the link 
+Create a directory on your PC called script.your_addonname.fun
+
+
+
+
+
+
+
+
+
+
+ 
+
+
+
+
