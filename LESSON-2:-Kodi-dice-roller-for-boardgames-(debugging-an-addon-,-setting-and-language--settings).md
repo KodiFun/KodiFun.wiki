@@ -67,11 +67,21 @@ Open the addon settings again an see that the variables are now named.
 
 [INSERT PICTURE]
 
-I see you thinking when is going to roll the dice.
+I see you thinking when is he going to roll the dice.
 well that is the easy part.
+adapt the dialog to the following code
+dice1 = random.randint(1, 6)
+dice2 = random.randint(1, 6)
+total = dice1+dice2
+line1 = str(dice1) + " and " + str(dice2)
+line2 = "With a total of " + str(total)
+xbmcgui.Dialog().ok(__addonname__, "You rolled", line1, line2 ) 
 
+and there you go a working diceroller
 
+[INSERT PICTURE]
 
+I know that we hardcoded text that should be in the strings.po, but he i have to leave something for you to. right?
 
 
 
