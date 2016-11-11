@@ -17,8 +17,32 @@ C:\Users\USERNAME\AppData\Roaming\Kodi\
 open notepad++ and add this directory as workspace (select /Kodi/ dir instead of /addons/script.diceroller.game/ this way we can also have a peek in the code of the other addons)
 
 ** ** Our first "pirated" Addon
-There a naming convention on how to call your addon find the link 
-Create a directory on your PC called script.your_addonname.fun
+There a naming convention on how to call your new addon depending on the type of addon
+plaese find the link[[http://kodi.wiki/view/Add-on_structure][Link naming convention]]
+
+I will call mine script.diceroller.game (not sure if that is correct)
+Create a directory on your PC called script.your_addonname.fun 
+unzip the addon zipfile that you used as an example into this directory.
+and add this folder to notepad++ as workspace and open the folder
+You should get following view
+
+edit addon.xml and enter your addon data in the highlighted fields
+
+Now is also a good time to adapt fanart.jpg and icon.png to give the icon a personal touch
+and take a look at the changelog if you modify your addon you can document it here.
+
+ok zip the directory
+and install it on kodi as an addon 
+
+And ...
+
+find the addon under PROGRAMS and launch it
+
+
+
+
+
+
 
 
 
